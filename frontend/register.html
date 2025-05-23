@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Register - Notes App</title>
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="cover-container container">
+  <h1>Create Account</h1>
+  <div id="error" class="error" style="display:none;"></div>
+  <form id="registerForm">
+    <input type="text" name="name" placeholder="Full Name" required />
+    <input type="email" name="email" placeholder="Email" required />
+    <input type="password" name="password" placeholder="Password" required />
+    <button type="submit">Register</button>
+  </form>
+  <div class="link" id="toLogin">Already have an account? Login</div>
+</div>
+<script src="app.js"></script>
+<script>initRegisterPage();</script>
+</body>
+</html>

@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Your Notes - Notes App</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <div class="header note-header">
+            <h2 id="welcomeUser">Welcome</h2>
+            <button id="logoutBtn" class="btn logout-btn">Logout</button>
+        </div>
+
+        <div class="form-header">
+            <h3>Your Notes</h3>
+            <button id="toggleAddBtn" class="btn small-btn">+ Add Note</button>
+        </div>
+
+        <table class="notes-table">
+            <thead>
+                <tr>
+                    <th>Title</th>
+                    <th>Content</th>
+                    <th>Actions</th>
+                </tr>
+            </thead>
+            <tbody id="notesList"></tbody>
+        </table>
+    </div>
+
+    <!-- Note Modal -->
+     <div class="cover-back hidden"></div>
+    <div id="noteModal" class="modal hidden">
+        <div class="modal-content">
+            <div class="header">
+                <button id="closeModal" class="close-btn">×</button>
+                <h3 id="formHeading">Add a new note</h3>
+            </div>
+            <div id="noteError" class="error" style="display:none;"></div>
+            <form id="addNoteForm">
+                <input type="hidden" name="note_id" />
+                <input type="text" name="title" placeholder="Note Title" required maxlength="255" />
+                <textarea name="content" placeholder="Note Content" rows="5" required maxlength="1000"></textarea>
+                <button type="submit" class="btn">Save Note</button>
+            </form>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <script>initNotesPage();</script>
+</body>
+
+</html>
